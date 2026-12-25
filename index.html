@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#17131f">
+<title>Grow or Get Eaten</title>
+<meta name="description" content="Eat the small ones. Run from the big ones.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grow or Get Eaten">
+<meta property="og:description" content="Eat the small ones. Run from the big ones. Can you eat the T. rex?">
+<meta property="og:image" content="%SITE%/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  html,body{margin:0;height:100%;background:#17131f;overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+  #gl,#hud{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated;display:block;touch-action:none}
+  #hud{pointer-events:none}
+  button{position:fixed;left:50%;transform:translateX(-50%);padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation}
+  button[hidden]{display:none}
+  button:focus-visible{outline:3px solid #ffe45c;outline-offset:3px}
+  button canvas{display:block;height:min(74px,9.5vh);image-rendering:pixelated}
+  #again{bottom:calc(17vh + env(safe-area-inset-bottom))}
+  #share{bottom:calc(5vh + env(safe-area-inset-bottom))}
+  @media (min-aspect-ratio:11/10){#again{left:29%}#share{left:74%}#again,#share{bottom:8vh}button canvas{height:min(74px,16vh)}}
+  #msg{position:fixed;inset:0;display:none;place-items:center;color:#f3e6c4;font:18px/1.5 ui-monospace,Consolas,monospace;padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-label="Grow or Get Eaten. Drag to move. Eat smaller dinos, run from bigger ones."></canvas>
+<canvas id="hud" aria-hidden="true"></canvas>
+<button id="again" hidden><canvas></canvas></button>
+<button id="share" hidden><canvas></canvas></button>
+<div id="msg" role="alert"></div>
+<script src="js/core.js"></script>
+<script src="js/dinos-first.js"></script>
+<script src="js/dinos-play.js"></script>
+<script src="js/dinos-wild.js"></script>
+<script src="js/land.js"></script>
+<script src="js/game.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
